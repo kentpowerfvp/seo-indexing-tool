@@ -1,0 +1,9 @@
+{
+  "sites": [
+    { "domain": "example.com" },
+    { "domain": "example.org", "dir": "example-org-site", "sitemap": "https://example.org/sitemap-0.xml" }
+  ],
+  "priority": [
+    ["example.org"]
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "seo-indexing-tool",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Google Indexing API + IndexNow submitter for multi-site SEO: Pacific-day quota ledger, ownership gate, URL Inspection pre-check and keyword-volume priority queue",
+  "main": "src/index.js",
+  "scripts": {
+    "dry": "node src/index.js --dry-run",
+    "dry:inspect": "node src/index.js --dry-run --inspect",
+    "staged": "node src/index.js",
+    "full": "node src/index.js --full",
+    "status": "node src/index.js --status",
+    "test": "node --test test/quota.test.js",
+    "queue": "node src/run-queue.js",
+    "indexnow": "node src/indexnow.js"
+  },
+  "dependencies": {
+    "googleapis": "^144.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "google-indexing-api",
+    "indexnow",
+    "search-console",
+    "sitemap",
+    "indexing"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kentpowerfvp/seo-indexing-tool"
+  }
+}

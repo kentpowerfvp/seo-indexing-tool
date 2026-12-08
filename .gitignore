@@ -1,0 +1,25 @@
+# --- Secrets: never commit ---
+.env
+.env.*
+!.env.example
+
+# Service-account / credential key files (broad: ALL json keys)
+*.json
+!package.json
+!package-lock.json
+!sites.example.json
+
+# Explicit patterns for Google service-account keys
+*service-account*
+*-key.json
+*credentials*.json
+
+# --- Your data (sites, ledger, queue) stays local ---
+sites.json
+submission-log.json
+queue.json
+
+node_modules/
+npm-debug.log*
+.DS_Store
+Thumbs.db
