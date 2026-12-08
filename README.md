@@ -1,4 +1,4 @@
-# indexing-tool
+# seo-indexing-tool
 
 A Node.js CLI that submits URLs from your sitemaps to the **Google Indexing API** and
 **IndexNow**, for one site or many, while managing the 200/day Google quota.
